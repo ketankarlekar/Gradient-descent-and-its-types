@@ -1,0 +1,13 @@
+Aspect,Batch GD,Stochastic GD,Mini-Batch GD
+Data Usage,Entire dataset,Single example,Subset of data
+Computational Cost,High,Low,Medium
+Memory Usage,High,Low,Medium
+Convergence Speed,Slow,Fast,Medium
+Convergence Stability,Very Stable,Unstable,Moderate
+Noise Level,Low,High,Medium
+Best Use Case,"Small datasets, precise convergence","Large datasets, online learning",Most practical applications
+Learning Rate Sensitivity,Low,High,Medium
+Scalability,Poor,Excellent,Good
+Parallelization,Good,Poor,Medium
+Online Learning,No,Yes,Partial
+Precision,High,Low,Medium-High
